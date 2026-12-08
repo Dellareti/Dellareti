@@ -1,9 +1,11 @@
 Hey there! 👋
 
-I am a software engineer passionate about building high-performance and scalable applications. I am currently an Information Systems undergraduate at [**UFMG**](https://www.ufmg.br/), with a technical background in Systems Development from [**COLTEC**](https://www.coltec.ufmg.br/)  
+I'm a full-stack software engineer who likes building fast and scalable applications.
 
 Currently working on:
-* [**PS1Recomp**](https://github.com/PS1Recomp/ps1-recomp) — *Runs PS1 games natively via static recompilation*
-* [**TorrentLeaf**](https://github.com/TorrentLeaf/TorrentLeaf) — *A torrent web platform using Go, Node.js and Next.js*
-* [**Ohara**](https://github.com/Dellareti/Ohara) — *A fast local manga reader using Vue and FastAPI*
-* [**MyMangaIndex**](https://mymangaindex.com/) — *Comprehensive Multilingual Manga Database*
+* [**MyMangaIndex**](https://mymangaindex.com/) — *Comprehensive Multilingual Manga Database, using React, Django, MongoDB, PostgreSQL, Redis and Elasticsearch*
+* [**TorrentLeaf**](https://github.com/TorrentLeaf/TorrentLeaf) — *Stream and read torrents in the browser without a full download, using Go, Node.js and Next.js*
+* [**Mapa do Sangue**](https://mapa-do-sangue.vercel.app/) — *Open map of blood stock levels across Brazilian blood centers, using Go and Next.js*
+* [**PS1Recomp**](https://github.com/PS1Recomp/ps1-recomp) — *Runs PS1 games natively via static recompilation, using C++ and CMake*
+* [**Ohara**](https://github.com/Dellareti/Ohara) — *Self-hosted manga reader with automatic library scanning and reading progress tracking, using Vue and FastAPI*
+
